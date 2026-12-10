@@ -2,7 +2,7 @@ name: lab-infra-monitoring-crds
 defaultNamespace: cattle-monitoring-system
 helm:
   releaseName: rancher-monitoring-crd
-  repo: https://charts.rancher.io
+  repo: https://raw.githubusercontent.com/rancher/charts/release-v2.14
   chart: rancher-monitoring-crd
   version: 109.0.6+up80.9.1-rancher.22
   timeoutSeconds: 1200
